@@ -1,0 +1,16 @@
+name: iquota-hotels
+type: remote
+meta:
+  category: travel
+  tags:
+    - travel
+    - hotels
+    - booking
+    - remote
+about:
+  title: iQuota Hotels
+  description: Live availability, prices and direct booking at independent hotels and holiday rentals (0% commission, pay at property)
+  icon: https://iquota.io/static/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://iquota.io/mcp
